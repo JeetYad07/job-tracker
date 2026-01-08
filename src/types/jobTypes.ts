@@ -8,7 +8,7 @@ export enum JobStatus {
 }
 
 export interface Job {
-  id: string;
+  id: number;
   title: string;
   company: string;
   applicationDate: string;
