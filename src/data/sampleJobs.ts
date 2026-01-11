@@ -2,7 +2,7 @@ import {type Job,JobStatus } from "../types/jobTypes";
 
 export const sampleJobs: Job[] = [
   {
-    id: "1",
+    id: 1,
     title: "Frontend Developer",
     company: "TechNova",
     applicationDate: "2026-01-03",
@@ -15,7 +15,7 @@ export const sampleJobs: Job[] = [
     updatedAt: "2026-01-03"
   },
   {
-    id: "2",
+    id: 2,
     title: "Backend Engineer",
     company: "CodeWorks",
     applicationDate: "2025-12-28",
@@ -28,7 +28,7 @@ export const sampleJobs: Job[] = [
     updatedAt: "2026-01-04"
   },
   {
-    id: "3",
+    id: 3,
     title: "Frontend Developer",
     company: "TechNova",
     applicationDate: "2026-01-03",
@@ -41,7 +41,7 @@ export const sampleJobs: Job[] = [
     updatedAt: "2026-01-03"
   },
   {
-    id: "4",
+    id: 4,
     title: "Backend Engineer",
     company: "CodeWorks",
     applicationDate: "2025-12-28",
